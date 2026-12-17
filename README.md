@@ -1,17 +1,17 @@
 # Movie Collection
 
-En React-övning där du ska skapa en interaktiv filmsamling. När användaren klickar på en filmknapp ska information om den valda filmen visas.
+En React-övning där du ska vidareutveckla din filmsamling genom att hämta filmdata från ett externt API istället för en lokal JSON-fil.
 
 ## Syfte
 
 Att träna på hur följande fungerar tillsammans i React:
 
 - `useState` – hantera vald film.
-- `useEffect` – reagera på förändringar i state.
-- `.map()` – rendera filmknappar.
-- `.find()` – hitta rätt filmobjekt.
-- Props – skicka data till en komponent.
-- Villkorlig rendering – visa innehåll baserat på state.
+- `useEffect` –  genomföra API-anrop och reagera på förändringar i state.
+- `fetch()` – hämta data från ett API.
+- `async/await` – hantera asynkrona anrop.
+- `try/catch` – hantera eventuella fel.
+- Villkorlig rendering – visa filminformation eller felmeddelanden.
 
 ## Kom igång
 
@@ -20,12 +20,14 @@ Att träna på hur följande fungerar tillsammans i React:
 3. Installera dependencies med `npm install`.
 4. Starta projektet med `npm run dev`.
 
-## Uppgift
+## API
 
-Styling, filmdata och komponenten `MovieCard` finns redan i projektet.
+Metod   Endpoint   Beskrivning
 
-Öppna `App.jsx` och följ de numrerade TODO-kommentarerna i ordning för att implementera funktionaliteten.
+GET     /movies    Hämtar alla filmer.
 
-Testa att samtliga filmknappar fungerar och att rätt filminformation visas.
+POST    /movie     Hämtar en specifik film baserat på dess ID.
+
+Base URL: https://moviepickerapi.vercel.app
 
 Lycka till!
