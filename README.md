@@ -22,12 +22,11 @@ Att träna på hur följande fungerar tillsammans i React:
 
 ## API
 
-Metod   Endpoint   Beskrivning
+| Metod | Endpoint | Beskrivning |
+|-------|----------|-------------|
+| GET   | `/movies` | Hämtar alla filmer. |
+| POST  | `/movie` | Hämtar en specifik film baserat på dess ID. |
 
-GET     /movies    Hämtar alla filmer.
-
-POST    /movie     Hämtar en specifik film baserat på dess ID.
-
-Base URL: https://moviepickerapi.vercel.app
+**Base URL:** https://moviepickerapi.vercel.app
 
 Lycka till!
