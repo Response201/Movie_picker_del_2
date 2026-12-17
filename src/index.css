@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #7c3aed;
+  --secondary-color: #a78bfa;
+  --hover-color: #6d28d9;
+  --background-color: #0f172a;
+  --card-color: #1e293b;
+  --text-color: #ffffff;
+  --muted-text-color: #cbd5e1;
+  --error:#ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--background-color);
+  color: var(--text-color);
+}

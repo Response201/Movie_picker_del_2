@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Fast & Curious: The Last Bug",
+    "year": 2024,
+    "rating": 5,
+    "image": "./images/bug.png"
+  },
+  {
+    "id": 2,
+    "title": "Mission Impossible: Center a Div",
+    "year": 2025,
+    "rating": 4,
+    "image": "./images/div.png"
+  },
+    {
+    "id": 3,
+    "title": "The Lord of the Pings",
+    "year": 2022,
+    "rating": 4,
+    "image": "./images/ping.png"
+  },
+  {
+    "id": 4,
+    "title": "The Devil Wears Tailwind",
+    "year": 2026,
+    "rating": 5,
+    "image": "./images/tailwind.png"
+  }
+]
